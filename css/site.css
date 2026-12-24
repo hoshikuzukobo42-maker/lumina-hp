@@ -461,3 +461,25 @@ body{overflow-x:clip}
 .castle-rooms .art{aspect-ratio:4/3}
 .castle-note{margin-top:clamp(28px,4vw,40px);max-width:720px;font-size:14px;color:var(--muted)}
 @media(max-width:760px){.castle-rooms{grid-template-columns:1fr}}
+
+/* ── Candidate update (2026-12-11): 3D hero framing, inline demo video, visual dev-log cards ── */
+.hero-bg img{object-position:66% 42%}
+@media(min-width:1600px){.hero-bg img{object-position:66% 24%}}
+@media(max-width:960px){.hero-bg img{object-position:80% 35%}}
+@media(max-width:760px){.hero-bg img{object-position:82% 35%}.hero .lead{word-break:normal;overflow-wrap:anywhere}}
+.film-player{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:#16122a;box-shadow:0 0 0 1.5px #e3c47fcc,0 16px 42px #0000004d,0 0 32px #c9a2ff38}
+.film-player video{width:100%;height:100%;object-fit:cover;display:block}
+.devlog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0 0 32px}
+.devlog-card{display:flex;flex-direction:column;padding:0;overflow:hidden;background:var(--surface);border-radius:var(--radius);border:1.5px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--gold-flow) 0 50%/300% 100% border-box;box-shadow:0 1px 2px #3a2a6a0a,0 14px 36px #6a4bb01f,0 0 22px #e9c46a1f;animation:border-flow 10s linear infinite}
+.devlog-media{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--bg-alt);border-radius:0;box-shadow:none}
+.devlog-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.devlog-media:hover img{transform:scale(1.02)}}
+.devlog-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.devlog-date{font:500 13px/1.6 var(--latin);letter-spacing:.06em;color:var(--accent)}
+.devlog-date::before{content:"✦";margin-right:6px;color:#d4a64a;font-size:11px}
+.devlog-body h3{color:var(--ink);font-size:17px;font-weight:500;line-height:1.55}
+.devlog-body p{color:var(--muted);font-size:14.5px;line-height:1.8}
+.doc .devlog-grid{margin-top:24px;margin-bottom:0}
+.doc .featured-demo{margin-top:24px;margin-bottom:32px}
+.doc .featured-demo video{aspect-ratio:16/9}
+@media(max-width:960px){.devlog-grid{grid-template-columns:1fr}}

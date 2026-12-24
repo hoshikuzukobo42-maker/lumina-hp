@@ -43,7 +43,7 @@
     <header class="page-head">
       <h1>ルミナの今と、これから。</h1>
       <p class="lead">ルミナは、会話と3D空間での動きをつなぐAIキャラクターとして開発しています。話して、まわりの様子をつかみ、その場に合った動きにつなげる。そのための試作と確認を重ねています。このページでは、進み具合や測った結果、試作動画をご紹介します。</p>
-      <p class="updated">2026年11月20日更新。11月19日と20日の動作検証を追加しました。試験は、制作者のMac（Apple M1 Max・32GB）で動かした試作アプリで行いました。</p>
+      <p class="updated">2026年12月11日更新。12月の実機デモ動画、3Dアバター刷新、空のお城の小物刷新、目のカメラを使った自律歩行の記録を追加しました。試験はいずれも制作者のMac（Apple M1 Max・32GB）で動かした試作アプリで行っています。</p>
       <nav class="toc" aria-label="このページの内容">
         <a href="#latest-verification">11月の検証結果</a>
         <a href="#prototype-overview">これまでの取り組み</a>
@@ -56,6 +56,57 @@
         <a href="#faq">よくある質問</a>
       </nav>
     </header>
+
+    <section id="december-updates" aria-labelledby="december-updates-title">
+      <h2 id="december-updates-title">12月の最新動画・開発ログ</h2>
+      <p class="section-intro">新しくなった3Dアバターと、立体モデルへ刷新した空のお城の試作アプリ（LuminaSky／Godot 4.6.2・Mac試作版）の記録です。</p>
+
+      <figure id="latest-demo-video" class="demo-recording featured-demo">
+        <video controls muted playsinline preload="metadata" width="1280" height="720" poster="lumina-sky-demo-20261211-poster.webp" aria-label="空のお城で手を振り微笑み、ホールから中庭まで歩く最新3Dルミナの実機デモ動画（約17秒・音声なし）" aria-describedby="latest-demo-caption">
+          <source src="lumina-sky-demo-20261211.mp4" type="video/mp4">
+          <a href="lumina-sky-demo-20261211.mp4">最新のデモ動画を開く（約17秒・音声なし）</a>
+        </video>
+        <figcaption id="latest-demo-caption">
+          <p><strong>2026年12月10日収録　最新3Dアバター実機デモ（約17秒・1280×720・30fps・音声なし）</strong><br>デバッグ用の操作UIを外したLuminaSkyの実機画面から、扉口での手振り挨拶、アップでのまばたきと笑顔、星模様のホールを歩く髪揺れ、噴水のある中庭から戻ってくる様子をまとめました。</p>
+          <p>撮影は制作者のMac（Apple M1 Max／Godot 4.6.2 Metal）のムービー出力で行っています。VRヘッドセット装着での実機動作は別途確認中であり、この映像には音声会話やヘッドセット装着時の結果を含みません。</p>
+          <p><a class="demo-watch-link" href="lumina-sky-demo-20261211.mp4">動画ファイルを直接開く（約5.0MB・音声なし）</a></p>
+        </figcaption>
+      </figure>
+
+      <div class="devlog-grid" aria-label="12月の開発ログ3件">
+        <article class="devlog-card">
+          <a class="devlog-media" href="images/devlog/devlog-01-avatar-20261211.webp" aria-label="3Dアバター刷新の比較画像を大きく開く">
+            <img src="images/devlog/devlog-01-avatar-20261211.webp" width="1280" height="720" loading="lazy" decoding="async" alt="11月20日の旧3Dモデルと12月の新3Dアバター実機画面の比較">
+          </a>
+          <div class="devlog-body">
+            <time class="devlog-date" datetime="2026-12-09">2026.12.01〜12.09</time>
+            <h3>1. 3Dアバターを公式デザインに近づけて刷新</h3>
+            <p>11月まで使っていた旧モデルから、公式イラストの顔立ち・濃い紫の長い髪・星の髪飾り・白と水色のジャケット・左右色違いの靴下を再現した新3Dアバターへ切り替えました。歩くときの髪とリボンの揺れや手振り・まばたきが実機上で動き、12月9日には首元と襟まわりの見え方も調整しています。</p>
+          </div>
+        </article>
+        <article class="devlog-card">
+          <a class="devlog-media" href="images/devlog/devlog-02-castle-props-20261211.webp" aria-label="空のお城の小物刷新比較を大きく開く">
+            <img src="images/devlog/devlog-02-castle-props-20261211.webp" width="1280" height="720" loading="lazy" decoding="async" alt="空中庭園の噴水・植木・ラベンダー鉢と図書ラウンジの本棚のBefore/After比較">
+          </a>
+          <div class="devlog-body">
+            <time class="devlog-date" datetime="2026-12-01">2026.12.01</time>
+            <h3>2. お城の噴水・本棚・望遠鏡を立体モデルへ</h3>
+            <p>試作アプリ内の「空のお城」で、単純な円柱や箱で仮置きしていた空中庭園の噴水・丸い植木・ラベンダー鉢、図書ラウンジの本棚、星見の間の望遠鏡や天球儀など計14点の小物を立体モデルへ差し替えました。歩ける場所や座れる家具の当たり判定はそのまま保っています。</p>
+          </div>
+        </article>
+        <article class="devlog-card">
+          <a class="devlog-media" href="images/devlog/devlog-03-eyes-walk-20261211.webp" aria-label="自分の目で見て歩く検証画像を大きく開く">
+            <img src="images/devlog/devlog-03-eyes-walk-20261211.webp" width="1280" height="720" loading="lazy" decoding="async" alt="左がルミナの左目カメラ視界、右が後ろから見た歩く様子">
+          </a>
+          <div class="devlog-body">
+            <time class="devlog-date" datetime="2026-12-08">2026.12.02〜12.08</time>
+            <h3>3. 「自分の目で見て歩く」自律移動の検証</h3>
+            <p>地図データに頼らず、ルミナの目の高さのカメラ映像だけを見て1歩ずつ判断し、テラスのベンチやソファ、噴水、望遠鏡へ歩いて到着を確かめる検証を行いました。12月2日の修正版では6回中6回で目的地付近（2m以内）に到着し、12月8日の再試験でも約32m先のベンチへの到達を確認しています。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="latest-verification" aria-labelledby="latest-verification-title">
       <h2 id="latest-verification-title">11月19〜20日の動作検証</h2>
       <p class="section-intro">空の城の試作アプリを、文字入力と無音の設定で動かしました。</p>
