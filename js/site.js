@@ -100,3 +100,25 @@
   });
   dialog.addEventListener('close', () => { if (opener && opener.isConnected) opener.focus(); });
 })();
+
+// Preserve existing deep links into closed dated archives.
+(() => {
+  const openArchive = () => {
+    if (!location.hash) return;
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+    const target = document.getElementById(id);
+    if (!target) return;
+    let archive = target.closest("details.historical-archive");
+    let opened = false;
+    while (archive) {
+      opened ||= !archive.open;
+      archive.open = true;
+      archive = archive.parentElement?.closest("details.historical-archive");
+    }
+    if (opened) requestAnimationFrame(() => target.scrollIntoView());
+  };
+  window.addEventListener("hashchange", openArchive);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", openArchive, {once:true});
+  else openArchive();
+})();

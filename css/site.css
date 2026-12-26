@@ -483,3 +483,55 @@ body{overflow-x:clip}
 .doc .featured-demo{margin-top:24px;margin-bottom:32px}
 .doc .featured-demo video{aspect-ratio:16/9}
 @media(max-width:960px){.devlog-grid{grid-template-columns:1fr}}
+
+/* Dated prototype records: retained verbatim media, explicitly archived. */
+.historical-archive { min-width: 0; margin-block: 1rem; }
+.historical-archive > summary { cursor: pointer; font-weight: 600; line-height: 1.7; padding: .75rem 1rem; border: 1px solid currentColor; border-radius: .65rem; }
+.historical-archive[open] > summary { margin-bottom: 1rem; }
+.historical-archive > summary:focus-visible { outline: 2px solid currentColor; outline-offset: .25rem; }
+
+/* Keep the full native hero framing visible at every viewport width. */
+.hero-bg {
+  aspect-ratio: 16 / 9;
+}
+.hero-bg img {
+  object-fit: contain;
+}
+.hero::before,
+.hero-bg::before,
+.hero-bg::after,
+.hero::after {
+  display: none;
+}
+
+@media (min-width: 961px) {
+  .hero {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    min-height: 0;
+  }
+  .hero-bg {
+    position: relative;
+    grid-area: 1 / 2;
+  }
+  .hero-inner {
+    grid-area: 1 / 1;
+    width: auto;
+    margin-inline: clamp(var(--gutter), calc((100vw - 1120px) / 2), 120px) var(--gutter);
+  }
+}
+
+.gallery-grid .art img,
+.doc .theme-media img,
+.doc .workbench-art img {
+  object-fit: contain;
+  object-position: center;
+}
+.doc .workbench-art {
+  aspect-ratio: 1280 / 853;
+}
+
+/* Past records are links only, never preview old-avatar pixels. */
+.archive-media-link{display:block;padding:1rem;line-height:1.7;color:var(--accent);text-decoration:underline}
+
+/* Opaque actual native portrait, keep existing contact-card composition. */
+.contact-card img{border-radius:12px}
