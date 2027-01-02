@@ -19,14 +19,14 @@
   <meta property="og:image" content="https://hoshikuzukobo42-maker.github.io/lumina-hp/images/sm05/ogp-development.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="制作室に立つ現在の3Dアバターのルミナ">
+  <meta property="og:image:alt" content="制作室に立つ3Dアバターのルミナ">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@hoshikuzukobo42">
   <meta name="twitter:title" content="開発状況・試作動画｜Lumina（ルミナ）">
   <meta name="twitter:description" content="Lumina（ルミナ）の試作アプリで、追従、家具への接触、カメラ画像を使った着席、会話に沿った案内を検証しました。結果と録画をご覧いただけます。">
   <meta name="twitter:image" content="https://hoshikuzukobo42-maker.github.io/lumina-hp/images/sm05/ogp-development.jpg">
-  <meta name="twitter:image:alt" content="制作室に立つ現在の3Dアバターのルミナ">
+  <meta name="twitter:image:alt" content="制作室に立つ3Dアバターのルミナ">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
@@ -41,9 +41,9 @@
   <main id="main" tabindex="-1">
   <div class="wrap">
     <header class="page-head">
-      <h1>ルミナの今と、これから。</h1>
-      <p class="lead">ルミナは、会話と3D空間での動きをつなぐAIキャラクターとして開発しています。話して、まわりの様子をつかみ、その場に合った動きにつなげる。そのための試作と確認を重ねています。このページでは、進み具合や測った結果、試作動画をご紹介します。</p>
-      <p class="updated">2026年12月11日更新。12月の実機デモ動画、3Dアバター刷新、空のお城の小物刷新、目のカメラを使った自律歩行の記録を追加しました。試験はいずれも制作者のMac（Apple M1 Max・32GB）で動かした試作アプリで行っています。</p>
+      <h1>開発の記録</h1>
+      <p class="lead">ルミナは、会話と3D空間での動きをつなぐAIキャラクターとして開発した試作です。このページでは、2026年10月から12月の試作と確認の記録、測った結果、試作動画を紹介します。現在は停止しています。</p>
+      <p class="updated">2026年12月11日更新。12月の実機デモ動画、3Dアバター刷新、空のお城の小物刷新、目のカメラを使った自律歩行の記録を追加しました。試験はいずれも、制作者のMac（Apple M1 Max・32GB）で動かした試作アプリで行いました。</p>
       <nav class="toc" aria-label="このページの内容">
         <a href="#latest-verification">11月の検証結果</a>
         <a href="#prototype-overview">これまでの取り組み</a>
@@ -64,10 +64,10 @@
       <details class="historical-archive">
         <summary>2026年12月10日収録の旧モデル実機動画を見る</summary>
       <figure id="latest-demo-video" class="demo-recording featured-demo">
-        <p class="archive-media-link"><a href="lumina-sky-demo-20261211.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+        <p class="archive-media-link"><a href="lumina-sky-demo-20261211.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
         <figcaption id="latest-demo-caption">
           <p><strong>2026年12月10日収録　当時の3Dアバター実機デモ（約17秒・1280×720・30fps・音声なし）</strong><br>デバッグ用の操作UIを外したLuminaSkyの実機画面から、扉口での手振り挨拶、アップでのまばたきと笑顔、星模様のホールを歩く髪揺れ、噴水のある中庭から戻ってくる様子をまとめました。</p>
-          <p>撮影は制作者のMac（Apple M1 Max／Godot 4.6.2 Metal）のムービー出力で行っています。VRヘッドセット装着での実機動作は別途確認中であり、この映像には音声会話やヘッドセット装着時の結果を含みません。</p>
+          <p>撮影は、制作者のMac（Apple M1 Max／Godot 4.6.2 Metal）のムービー出力で行いました。この映像には、音声会話やVRヘッドセット装着時の結果は含まれていません。</p>
           <p><a class="demo-watch-link" href="lumina-sky-demo-20261211.mp4">動画ファイルを直接開く（約5.0MB・音声なし）</a></p>
         </figcaption>
       </figure>
@@ -81,7 +81,7 @@
           <div class="devlog-body">
             <time class="devlog-date" datetime="2026-12-09">2026.12.01〜12.09</time>
             <h3>1. 3Dアバターを公式デザインに近づけて刷新</h3>
-            <p>11月まで使っていた旧モデルから、公式イラストの顔立ち・濃い紫の長い髪・星の髪飾り・白と水色のジャケット・左右色違いの靴下を再現した新3Dアバターへ切り替えました。歩くときの髪とリボンの揺れや手振り・まばたきが実機上で動き、12月9日には首元と襟まわりの見え方も調整しています。</p>
+            <p>11月まで使っていた旧モデルから、公式イラストの顔立ち・濃い紫の長い髪・星の髪飾り・白と水色のジャケット・左右色違いの靴下を再現した新3Dアバターへ切り替えました。歩くときの髪とリボンの揺れ、手振り、まばたきが実機上で動きました。12月9日には、首元と襟まわりの見え方も調整しました。</p>
           </div>
         </article>
         <article class="devlog-card">
@@ -89,7 +89,7 @@
           <div class="devlog-body">
             <time class="devlog-date" datetime="2026-12-01">2026.12.01</time>
             <h3>2. お城の噴水・本棚・望遠鏡を立体モデルへ</h3>
-            <p>試作アプリ内の「空のお城」で、単純な円柱や箱で仮置きしていた空中庭園の噴水・丸い植木・ラベンダー鉢、図書ラウンジの本棚、星見の間の望遠鏡や天球儀など計14点の小物を立体モデルへ差し替えました。歩ける場所や座れる家具の当たり判定はそのまま保っています。</p>
+            <p>試作アプリ内の「空のお城」で、単純な円柱や箱で仮置きしていた空中庭園の噴水・丸い植木・ラベンダー鉢、図書ラウンジの本棚、星見の間の望遠鏡や天球儀など計14点の小物を立体モデルへ差し替えました。歩ける場所や座れる家具の当たり判定は、そのまま保ちました。</p>
           </div>
         </article>
         <article class="devlog-card">
@@ -106,16 +106,16 @@
 
     <section id="latest-verification" aria-labelledby="latest-verification-title">
       <h2 id="latest-verification-title">11月19〜20日の動作検証</h2>
-      <p class="section-intro">空の城の試作アプリを、文字入力と無音の設定で動かしました。</p>
+      <p class="section-intro">空の城の試作アプリを、文字入力・音声なしの設定で動かしました。</p>
       <div class="grid">
         <article class="card">
           <h3>ついてきて、途中で待つ</h3>
-          <p>「ついてきて」で追従を始め、「ここで待ってて」で止まります。地上階では約14.6 m追従し、高低差約4.65 mの階段では、上り・下り・途中停止をそれぞれ確認しました。これらの試験で衝突は0件でした。下の階に先に移動した来訪者へ追従するときは、進める着地点を下の階で探し直します。</p>
+          <p>「ついてきて」で追従を始め、「ここで待ってて」で止まりました。地上階では約14.6 m追従し、高低差約4.65 mの階段では、上り・下り・途中停止をそれぞれ確認しました。これらの試験で衝突は0件でした。下の階に先に移動した来訪者へ追従するときは、進める着地点を下の階で探し直しました。</p>
           <p><a href="#stair-follow-video">上り</a>・<a href="#stair-descent-video">下り</a>・<a href="#stair-stop-video">途中停止</a>の動画</p>
         </article>
         <article class="card">
           <h3>家具や本を指先で触る</h3>
-          <p>文字で対象と使う手を指定すると、ルミナが対象のそばまで行って手を伸ばします。最初の検証で指先が触れていた時間は、読書机の天板に右手で約1.00秒、飾り棚に左手で約1.02秒、読書机の開いた本に右手で約0.33秒でした。机を隠した試験では、動きの生成を始めずに終了しました。</p>
+          <p>文字で対象と使う手を指定すると、ルミナが対象のそばまで行って手を伸ばしました。最初の検証で指先が触れていた時間は、読書机の天板に右手で約1.00秒、飾り棚に左手で約1.02秒、読書机の開いた本に右手で約0.33秒でした。机を隠した試験では、動きの生成を始めずに終了しました。</p>
           <p><a href="#desk-touch-video">読書机</a>・<a href="#shelf-touch-video">飾り棚</a>・<a href="#book-touch-video">開いた本</a>への接触動画</p>
         </article>
         <article class="card">
@@ -124,7 +124,7 @@
         </article>
         <article class="card">
           <h3>会話に沿って案内する</h3>
-          <p>図書ラウンジの話題を覚え、案内を提案し、来訪者が同意してから歩き始めるところを確認しました。案内中に質問されると足を止めて文字で返事をし、続けてよいかを尋ねます。同意すると同じ行き先への案内を再開します。</p>
+          <p>図書ラウンジの話題を覚え、案内を提案し、来訪者が同意してから歩き始めるところを確認しました。案内中に質問されると足を止めて文字で返事をし、続けてよいかを尋ねました。同意すると、同じ行き先への案内を再開しました。</p>
         </article>
       </div>
       <div class="card faq motion-checklist"><details>
@@ -136,18 +136,18 @@
       <h2 id="prototype-overview-title">10月に取り組んだこと</h2>
       <p class="lead section-intro">2026年10月時点の検証と開発の記録です。</p>
       <div class="grid">
-        <article class="card"><span class="status">試作アプリで動作</span><h3>声での<wbr>やり取り</h3><p>マイクボタンを押して話しかけると、聞き取って、声で答えます。日常の短い話しかけで、話しかけてから声が出るまで5.5〜8.8秒でした（10月17日）。</p><p class="small">マイクを開いたままの常時の聞き取りは、まだできません。試験の声は macOS の読み上げ音声で、人の声ではまだ測っていません。</p></article>
-        <article class="card"><span class="status">試作アプリで動作</span><h3>歩く・<wbr>座る</h3><p>12の部屋を順に歩かせて、すべての区間で目的の部屋に着きました。家具や壁へのめり込みはありませんでした。リビングのソファ、読書室のアームチェア、衣装室のオットマンに座れます。</p><p class="small">座る前に、目のカメラで椅子を2回確かめます。部屋から部屋への移動では、まだ目は使っていません。</p></article>
-        <article class="card"><span class="status">試作アプリで動作</span><h3>話の途中で<wbr>止める</h3><p>停止ボタンを押すと、アプリの中では0.25〜3.9ミリ秒で声を止めます。マイクで「止まって」「待って」などと言っても止まり、止める言葉ではない発話160個で誤って止まったことはありませんでした。</p><p class="small">ルミナの声がマイクに入っているときは、声で止められるのは半分ほどです。人の声での成功率はまだ測っていません。</p></article>
-        <article class="card"><span class="status">改善を続けています</span><h3>話し方と<wbr>ルミナらしさ</h3><p>本人の返事が、決まり文句に置き換わってしまう問題を直しました。誤って置き換わっていた162件のうち、本人の返事が残るのは12件から157件になりました。</p><p class="small">長く話し続けたときの自然さは、引き続き確かめています。</p></article>
+        <article class="card"><span class="status">試作アプリで動作</span><h3>声での<wbr>やり取り</h3><p>マイクボタンを押して話しかけると、聞き取って声で答えました。日常の短い話しかけで、話しかけてから声が出るまで5.5〜8.8秒でした（10月17日）。</p><p class="small">マイクを開いたままの常時聞き取りは、できませんでした。試験の声はmacOSの読み上げ音声で、人の声では測っていません。</p></article>
+        <article class="card"><span class="status">試作アプリで動作</span><h3>歩く・<wbr>座る</h3><p>12の部屋を順に歩かせて、すべての区間で目的の部屋に着きました。家具や壁へのめり込みはありませんでした。リビングのソファ、読書室のアームチェア、衣装室のオットマンに座れました。</p><p class="small">座る前に、目のカメラで椅子を2回確かめました。部屋から部屋への移動では、目を使っていませんでした。</p></article>
+        <article class="card"><span class="status">試作アプリで動作</span><h3>話の途中で<wbr>止める</h3><p>停止ボタンを押すと、アプリの中では0.25〜3.9ミリ秒で声が止まりました。マイクで「止まって」「待って」などと言っても止まり、止める言葉ではない発話160個で誤って止まったことはありませんでした。</p><p class="small">ルミナの声がマイクに入っているときは、声で止められたのは半分ほどでした。人の声での成功率は測っていません。</p></article>
+        <article class="card"><span class="status">当時の改善記録</span><h3>話し方と<wbr>ルミナらしさ</h3><p>本人の返事が、決まり文句に置き換わってしまう問題を直しました。誤って置き換わっていた162件のうち、本人の返事が残るのは12件から157件になりました。</p><p class="small">長く話し続けたときの自然さは、未確認です。</p></article>
       </div>
-      <p class="disclaimer">どれも開発の途中です。</p>
+      <p class="disclaimer">いずれも試作の段階です。</p>
     </section>
     <section id="response" aria-labelledby="response-demo-title">
   <div id="response-demo">
   <div class="bench-inner">
     <h2 id="response-demo-title">返事が届くまでの時間</h2>
-    <p class="bench-intro">数字だけでは伝わりにくい「待ち時間」を、体験できるようにしました。開発中の会話の仕組みで実際に測った20回分の待ち時間を、ボタンで再現できます。</p>
+    <p class="bench-intro">当時の会話の仕組みで測った20回分の待ち時間を、ボタンで再現できます。</p>
     <div class="bench-card">
       <div class="bench-stats">
         <div class="bench-stat"><small>中央値</small><strong>1.35<span class="bench-unit"> 秒</span></strong></div>
@@ -188,13 +188,13 @@
     <section id="action" aria-labelledby="action-title">
       <h2 id="action-title">会話から、動きへ</h2>
       <div class="card">
-        <p>「右手で2回手を振ってから空を見て」のように、複数の動作を順に頼めます。11月19日の試験では、指定した手と回数で動作することや、拍手の途中で左手の手振りに切り替えることを確認しました。11月20日の再試験では、左右と後ろを向くときに、足を置くタイミングに合わせて身体の回転を調整しました。</p>
-        <p>歩行と追従では、Godotで通れる経路を求め、足裏と床の位置を合わせます。生成を指定した動作では、ARDYが指示からVRMA形式のアニメーションを作り、ルミナの3Dモデルで再生します。接触動作ではさらに、手足の関節の角度を計算する逆運動学で、指先を対象の表面に合わせています。</p>
+        <p>「右手で2回手を振ってから空を見て」のように、複数の動作を順に頼めました。11月19日の試験では、指定した手と回数で動作することや、拍手の途中で左手の手振りに切り替えることを確認しました。11月20日の再試験では、左右と後ろを向くときに、足を置くタイミングに合わせて身体の回転を調整しました。</p>
+        <p>歩行と追従では、Godotで通れる経路を求め、足裏と床の位置を合わせました。生成を指定した動作では、ARDYが指示からVRMA形式のアニメーションを作り、ルミナの3Dモデルで再生しました。接触動作ではさらに、逆運動学で指先を対象の表面に合わせました。</p>
       </div>
       <div class="theme-grid">
-        <article class="card theme-card"><a class="theme-media" href="images/sm05/conversation-1280.webp"><img src="images/sm05/conversation-640.webp" srcset="images/sm05/conversation-640.webp 640w, images/sm05/conversation-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>言葉を、交わす。</h3><p>話の流れをくみ取って、いろいろな話題に応える。返事を待つ時間も短くして、言葉のキャッチボールが自然に続く会話を目指しています。</p></article>
-        <article class="card theme-card"><a class="theme-media" href="images/sm05/dawn-1280.webp"><img src="images/sm05/dawn-640.webp" srcset="images/sm05/dawn-640.webp 640w, images/sm05/dawn-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="お城の室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>周りに、気づく。</h3><p>目の前に何があって、いまどんな状況なのか。見えているものを手がかりに周りの様子をつかみ、その場に合った反応につなげていきます。</p></article>
-        <article class="card theme-card"><a class="theme-media" href="images/sm05/atelier-1280.webp"><img src="images/sm05/atelier-640.webp" srcset="images/sm05/atelier-640.webp 640w, images/sm05/atelier-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="制作室に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>自分で考え、動く。</h3><p>目指す場所まで、どう進めばいいのか。周りを見て動き方を選び、通れないところがあれば道を考え直す。そんなふうに自分で判断して動けるかを、試しています。</p></article>
+        <article class="card theme-card"><a class="theme-media" href="images/sm05/conversation-1280.webp"><img src="images/sm05/conversation-640.webp" srcset="images/sm05/conversation-640.webp 640w, images/sm05/conversation-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>言葉を、交わす。</h3><p>話の流れをくみ取って、いろいろな話題に応える動きを試しました。</p></article>
+        <article class="card theme-card"><a class="theme-media" href="images/sm05/dawn-1280.webp"><img src="images/sm05/dawn-640.webp" srcset="images/sm05/dawn-640.webp 640w, images/sm05/dawn-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="お城の室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>周りに、気づく。</h3><p>目のカメラの映像を手がかりに、周りの様子を捉える動きを試しました。</p></article>
+        <article class="card theme-card"><a class="theme-media" href="images/sm05/atelier-1280.webp"><img src="images/sm05/atelier-640.webp" srcset="images/sm05/atelier-640.webp 640w, images/sm05/atelier-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="制作室に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>自分で考え、動く。</h3><p>周りを見て動き方を選び、目的地まで進む動きを試しました。</p></article>
       </div>
     </section>
     <section id="release" aria-labelledby="release-title">
@@ -212,21 +212,21 @@
         <h4 id="stair-clips-title">階段での追従と停止</h4>
         <div class="verification-videos motion-clip-grid" aria-labelledby="stair-clips-title" role="group">
           <figure id="stair-follow-video" class="demo-recording">
-            <p class="archive-media-link"><a href="lumina-stair-follow-20261120.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="lumina-stair-follow-20261120.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="stair-follow-caption">
               <p><strong>階段を上って追従する</strong><br>ルミナが階段を上り、上階に着くまでが映っています。階段に沿う経路計算と、足裏の位置を段差に合わせる処理を使っています。撮影時は追従の確認のため会話の接続を無効にしています。</p>
               <p><a href="lumina-stair-follow-20261120.mp4">階段の動画を直接開く（約19秒）</a></p>
             </figcaption>
           </figure>
           <figure id="stair-descent-video" class="demo-recording">
-            <p class="archive-media-link"><a href="lumina-stair-descent-20261120.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="lumina-stair-descent-20261120.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="stair-descent-video-caption">
               <p><strong>階段を下りて追従する</strong><br>上階から階段を下り、地上階に着くまでを収録しました。</p>
               <p><a href="lumina-stair-descent-20261120.mp4">階段を下りて追従する動画を直接開く</a></p>
             </figcaption>
           </figure>
           <figure id="stair-stop-video" class="demo-recording">
-            <p class="archive-media-link"><a href="lumina-stair-stop-20261120.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="lumina-stair-stop-20261120.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="stair-stop-video-caption">
               <p><strong>階段の途中で止まる</strong><br>「ここで待ってて」の指示を受けて、足を踏み直してから階段の途中で止まります。</p>
               <p><a href="lumina-stair-stop-20261120.mp4">階段の途中で止まる動画を直接開く</a></p>
@@ -236,21 +236,21 @@
         <h4 id="touch-clips-title">家具と本への接触</h4>
         <div class="verification-videos motion-clip-grid" aria-labelledby="touch-clips-title" role="group">
           <figure id="desk-touch-video" class="demo-recording">
-            <p class="archive-media-link"><a href="lumina-desk-touch-20261120.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="lumina-desk-touch-20261120.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="desk-touch-caption">
               <p><strong>右手で読書机に触れる</strong><br>文字で「生成モーションで読書机に右手で触れて」と頼んだ場面です。ARDYが生成したVRMAの動きに、逆運動学で指先を天板に合わせる処理を加えています。この試験では約1秒の接触を確認しました。</p>
               <p><a href="lumina-desk-touch-20261120.mp4">読書机の動画を直接開く（約3.5秒）</a></p>
             </figcaption>
           </figure>
           <figure id="shelf-touch-video" class="demo-recording">
-            <p class="archive-media-link"><a href="lumina-shelf-touch-20261120.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="lumina-shelf-touch-20261120.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="shelf-touch-video-caption">
               <p><strong>左手で飾り棚に触れる</strong><br>「飾り棚に左手で触れて」と頼み、左手の指先が棚の表面に触れるところを収録しました。</p>
               <p><a href="lumina-shelf-touch-20261120.mp4">左手で飾り棚に触れる動画を直接開く</a></p>
             </figcaption>
           </figure>
           <figure id="book-touch-video" class="demo-recording">
-            <p class="archive-media-link"><a href="lumina-book-touch-20261120.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="lumina-book-touch-20261120.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="book-touch-video-caption">
               <p><strong>右手で開いた本に触れる</strong><br>「読書机の開いた本に右手で触れて」と頼み、右手の指先が開いたページに触れるところを収録しました。この撮影では約1.07秒の接触を確認しました。</p>
               <p><a href="lumina-book-touch-20261120.mp4">右手で開いた本に触れる動画を直接開く</a></p>
@@ -263,10 +263,10 @@
       <details class="historical-archive">
         <summary>2026年11月1日収録の試作動画を見る</summary>
       <div id="demo-video"><figure class="demo-recording">
-      <p class="archive-media-link"><a href="lumina-sky-20261101-v2.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+      <p class="archive-media-link"><a href="lumina-sky-20261101-v2.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
       <figcaption id="development-demo-caption">
         <p><strong>2026年11月1日収録の<wbr><span class="nw">試作動画（音声なし・25.6秒）</span></strong><br>ルミナが3D空間で動く試作版で収録しました。画面の会話欄に返事が出たあと、ルミナが周りを探してソファまで歩き、腰を下ろすところまでが映っています。</p>
-        <p>ルミナの姿は、ウェブライブで使っている衣装のモデルを、この撮影のときだけ試作版に読み込んだものです。試作版にふだん入っているモデルとは見た目が違います。肌や髪の色も、ウェブライブの会場と同じに見えるよう、この撮影のときだけ合わせています。</p>
+        <p>ルミナの姿は、別の衣装のモデルを、この撮影のときだけ試作版に読み込んだものです。試作版にふだん入っているモデルとは見た目が違います。肌や髪の色も、この撮影のときだけ合わせています。</p>
         <p>録画用の機能で1コマずつ記録しているため、映像の中の時間の進み方は、実際にかかった時間とは同じではありません。見た目や動き、画面に出る文字や数字は、収録した時点の試作版のものです。</p>
         <p>この映像から、いまのルミナの仕上がりや、声で返事をするまでの速さがわかるわけではありません。収録した時期も使っていた仕組みも、上の「返事までの時間」を測ったときとは違います。</p>
         <p><a class="demo-watch-link" href="lumina-sky-20261101-v2.mp4">動画ファイルを直接開く（音声なし）</a></p>
@@ -277,14 +277,14 @@
         <summary>2026年10月15日収録の歩行記録を見る</summary>
       <div id="ardy-verification" aria-labelledby="ardy-verification-title">
         <h3 id="ardy-verification-title">10月15日収録：歩いて、止まって、また歩く</h3>
-        <p>髪の流れや衣装、靴を調整した3Dモデルで、あらかじめ用意した歩き方のデータを再生して確かめた映像です。歩いて止まり、その位置からまた歩き出すところまで映っています。イラストへの見た目の近さと、歩き方の自然さは、引き続き調整しています。</p>
+        <p>髪の流れや衣装、靴を調整した3Dモデルで、あらかじめ用意した歩き方のデータを再生して確かめた映像です。歩いて止まり、その位置からまた歩き出すところまで映っています。イラストへの見た目の近さと、歩き方の自然さは、未完成です。</p>
         <div class="verification-videos">
           <figure class="demo-recording">
-            <p class="archive-media-link"><a href="ardy-c24combined-walk-20261015.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="ardy-c24combined-walk-20261015.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="ardy-walk-caption"><p><strong>最後まで歩く · 約6秒・音声なし</strong><br>歩き終えたあとの立ち姿まで映っています。</p><p><a href="ardy-c24combined-walk-20261015.mp4">動画を直接開く</a></p></figcaption>
           </figure>
           <figure class="demo-recording">
-            <p class="archive-media-link"><a href="ardy-c24combined-stop-resume-20261015.mp4">過去版の収録映像を開く（現行アバターではありません）</a></p>
+            <p class="archive-media-link"><a href="ardy-c24combined-stop-resume-20261015.mp4">過去版の収録映像を開く（当時のモデルです）</a></p>
             <figcaption id="ardy-stop-resume-caption"><p><strong>止まって、その場から再開 · 約11秒・音声なし</strong><br>立ち止まったあと、元の位置に戻らずに歩き出しています。</p><p><a href="ardy-c24combined-stop-resume-20261015.mp4">動画を直接開く</a></p></figcaption>
           </figure>
         </div>
@@ -296,8 +296,8 @@
       <h2 id="progress-1018-title">10月16日〜18日の進捗</h2>
       <div class="grid">
         <article class="card"><span class="status">10月17日</span><h3>マイクで話しかける</h3><p>試作アプリにマイクボタンを付けました。押して話し、もう一度押すと送られます。聞き取ったあと6.7〜8.1秒で声で答えました（2回中2回）。</p></article>
-        <article class="card"><span class="status">10月17日</span><h3>身振りを、言われた回数どおりに</h3><p>うなずく・首を振る・手招き・手を振る・拍手・お辞儀の6種類は、「3回」などの回数どおりに動きます。12通りの頼み方で、すべて回数どおりでした（回数は1〜3回まで）。</p></article>
-        <article class="card"><span class="status">10月17日</span><h3>教えたことを覚えておく</h3><p>アプリを閉じて起動し直しても、教えた名前などを答えられるようにしました。「全部忘れて」と言うと消えます。</p></article>
+        <article class="card"><span class="status">10月17日</span><h3>身振りを、言われた回数どおりに</h3><p>うなずく、首を振る、手招き、手を振る、拍手、お辞儀の6種類は、「3回」などの回数どおりに動きました。12通りの頼み方で、すべて回数どおりでした（回数は1〜3回まで）。</p></article>
+        <article class="card"><span class="status">10月17日</span><h3>教えたことを覚えておく</h3><p>アプリを閉じて起動し直しても、教えた名前などを答えられるようにしました。「全部忘れて」と言うと消えました。</p></article>
         <article class="card"><span class="status">10月18日</span><h3>歩き方を作り直す</h3><p>女性の歩き方の参考データ（モーションキャプチャの直線歩行29本）に合わせて、歩幅、腰の傾き、腕の振り、つま先の向きを作り直しました。1分あたり112歩、歩く速さは毎秒0.8mです。</p></article>
         <article class="card"><span class="status">10月18日</span><h3>声が出るまでを短く</h3><p>最初の文が長いときは、文の途中の読点までを先に声にするようにしました。最初の声が出るまでの時間は、中央値18.5秒から9.7秒になりました。1つ目と2つ目の声の間の無音も、中央値6.6秒から0.7秒に縮みました。</p></article>
       </div>
@@ -305,9 +305,9 @@
     <section id="latest-progress" aria-labelledby="latest-progress-title">
       <h2 id="latest-progress-title">10月15日の進捗</h2>
       <div class="grid">
-        <article class="card"><span class="status">表示・操作を確認</span><h3>イラストと紹介ページ</h3><p>紹介用のイラストを新しくして、動画・開発状況・ガイドラインのページを見直しました。画像の拡大表示と、試作動画の再生をブラウザーで確かめています。</p></article>
-        <article class="card"><span class="status">修正して確認中</span><h3>会話の終了と中断</h3><p>会話を終えるときや、途中で止めるときの処理を直して、会話の仕組みに取り入れました。テストと実際のやり取りで確かめています。声でのやり取りや、長く続けた会話の質は、引き続き確かめています。</p></article>
-        <article class="card"><span class="status">当時のモデルを反映</span><h3>モデルと歩き方</h3><p>髪の流れや衣装、靴を調整した3Dモデルを試作アプリに入れ、歩く・止まる・その場から歩き出す動きを確かめました。上の検証動画も、このモデルで撮り直しています。イラストへの見た目の近さは、さらに詰めていきます。3D体験版を公開するかどうかは、まだ決まっていません。</p></article>
+        <article class="card"><span class="status">表示・操作を確認</span><h3>イラストと紹介ページ</h3><p>紹介用のイラストを新しくして、動画・開発状況・ガイドラインのページを見直しました。画像の拡大表示と、試作動画の再生をブラウザーで確かめました。</p></article>
+        <article class="card"><span class="status">当時の修正記録</span><h3>会話の終了と中断</h3><p>会話を終えるときや、途中で止めるときの処理を直して、会話の仕組みに取り入れました。テストと実際のやり取りで確かめました。声でのやり取りや、長く続けた会話の質は未確認です。</p></article>
+        <article class="card"><span class="status">当時のモデルを反映</span><h3>モデルと歩き方</h3><p>髪の流れや衣装、靴を調整した3Dモデルを試作アプリに入れ、歩く・止まる・その場から歩き出す動きを確かめました。上の検証動画も、このモデルで撮り直しています。イラストへの見た目の近さは、未完成です。3D体験版を公開するかどうかは、まだ決まっていません。</p></article>
       </div>
     </section>
     <section id="development-log" aria-labelledby="development-log-title">
@@ -321,14 +321,14 @@
         <article class="card">
           <span class="status">記録を見直し</span>
           <h3>歩き方の評価</h3>
-          <p>記録しておいた歩き方のデータを同じ基準で分析し直し、計算に誤りがないかを調べました。立ち止まったり向きを変えたりしながら歩き続けたときに自然に見えるかは、まだ確かめていません。</p>
+          <p>記録しておいた歩き方のデータを同じ基準で分析し直し、計算に誤りがないかを調べました。立ち止まったり向きを変えたりしながら歩き続けたときに自然に見えるかは、確かめていません。</p>
         </article>
       </div>
     </section>
-    <figure class="workbench-art"><img src="images/sm05/workbench-1280.webp" srcset="images/sm05/workbench-640.webp 640w, images/sm05/workbench-1280.webp 1280w" sizes="min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px)))" width="1280" height="720" loading="lazy" decoding="async" alt="制作室に立つ現在の3Dアバターのルミナ"></figure>
+    <figure class="workbench-art"><img src="images/sm05/workbench-1280.webp" srcset="images/sm05/workbench-640.webp 640w, images/sm05/workbench-1280.webp 1280w" sizes="min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px)))" width="1280" height="720" loading="lazy" decoding="async" alt="制作室に立つ3Dアバターのルミナ"></figure>
     <section id="not-yet" aria-labelledby="not-yet-title">
       <h2 id="not-yet-title">引き続き確認すること</h2>
-      <p class="section-intro">対応範囲を広げている機能や、追加の検証が必要な項目です。</p>
+      <p class="section-intro">当時、追加の検証が必要だった項目です。</p>
       <div class="card"><ul class="plain-list">
         <li>マイクを開いたままの、常時の聞き取り（話すときはマイクボタンを押します）</li>
         <li>ルミナが話している最中に、声で確実に止めること（ルミナの声がマイクに入ると半分ほど）</li>
@@ -342,11 +342,11 @@
     <section id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">よくある質問</h2>
       <div class="card faq">
-        <details><summary>いま<wbr>ルミナと<wbr>話せますか？</summary><p>いいえ。ルミナは制作者のMacで動かしている試作で、話せるのは制作者の手元だけです。このページの「待ち時間を体験する」は、測った待ち時間を再現するだけで、AIが返事を作っているわけではありません。体験版を公開するかどうかは、時期も含めてまだ決まっていません。</p></details>
+        <details><summary>いま<wbr>ルミナと<wbr>話せますか？</summary><p>いいえ。ルミナは、制作者のMacで開発した試作です。現在は停止していて、話すことはできません。このページの「待ち時間を体験する」は、測った待ち時間を再現するだけで、AIが返事を作っているわけではありません。体験版を公開するかどうかは、時期も含めてまだ決まっていません。</p></details>
         <details><summary>返事は<wbr>いつも<wbr>1.35秒で<wbr>届きますか？</summary><p>いいえ。1.35秒は、今回の条件で20回測ったときの中央値（速い順に並べたときに真ん中にくる2回の平均）です。最短は1.07秒、最長は7.73秒でした。質問の内容やそれまでの会話、そのときの状況によって変わります。</p></details>
         <details><summary>声での<wbr>会話も<wbr>同じ速さですか？</summary><p>いいえ。上の1.35秒は、文章で返事が届くまでの時間です。声で話しかけた場合は、話しかけてから声が出るまで、日常の短い話しかけで5.5〜8.8秒でした（10月17日）。長く待機したあとの1回目や、長い説明を求めたときは、もっとかかることがあります。</p></details>
         <details><summary>ルミナにはどんな動きを頼めますか？</summary><p>「ついてきて」「ここで待ってて」「テラスのベンチに座って」「読書机の開いた本に右手で触れて」などを、試作アプリの文字入力で確認しました。<a href="#latest-verification">実際に確認した動作を見る</a></p></details>
-        <details><summary>VRMAは何に使っていますか？</summary><p>VRMAはアバターの動きを保存する形式です。ルミナの試作では、ARDYが指示から生成した動きをVRMAで受け取り、3Dモデルの骨格に適用しています。<a href="#action">会話から動きにつなぐ仕組みを見る</a></p></details>
+        <details><summary>VRMAは何に使っていますか？</summary><p>VRMAは、アバターの動きを保存する形式です。ルミナの試作では、ARDYが指示から生成した動きをVRMAで受け取り、3Dモデルの骨格に適用しました。<a href="#action">会話から動きにつなぐ仕組みを見る</a></p></details>
       </div>
     </section>
     <div class="closing"><a class="button" href="index.html">← トップへ戻る</a></div>
@@ -357,7 +357,7 @@
       <div class="footer-id"><img src="images/sm05/portrait-icon-256.webp" width="256" height="256" loading="lazy" decoding="async" alt=""><div><p class="brand">L<span class="brand-star" aria-hidden="true">✦</span>MINA</p><p>会話の先まで、一緒に。</p></div></div>
       <nav class="footer-nav" aria-label="サイト内リンク"><a href="index.html">トップ</a><a href="development.html">開発状況・試作動画</a><a href="guidelines.html">利用・二次創作ガイドライン</a><a href="https://x.com/hoshikuzukobo42" rel="external noopener">X @hoshikuzukobo42</a></nav>
     </div>
-    <div class="footer-bottom"><p>ルミナは制作者のMacで動かしている開発中の試作です。販売・配布はしていません。</p><p>ルミナの声：<a href="https://tyc.rei-yumesaki.net/material/corpus/" rel="external noopener">つくよみちゃんコーパス</a>（CV.夢前黎）の声質を使った音声合成 / Licensed by Rei Yumesaki</p><p>© 2026 @hoshikuzukobo42</p></div>
+    <div class="footer-bottom"><p>ルミナは、制作者のMacで開発した試作です。現在は停止していて、販売・配布はしていません。</p><p>ルミナの声：<a href="https://tyc.rei-yumesaki.net/material/corpus/" rel="external noopener">つくよみちゃんコーパス</a>（CV.夢前黎）の声質を使った音声合成 / Licensed by Rei Yumesaki</p><p>© 2026–2027 @hoshikuzukobo42</p></div>
   </footer>
 <script src="js/bench.js" defer></script>
 <script src="js/site.js" defer></script>
