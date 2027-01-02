@@ -41,7 +41,7 @@
   <main id="main" tabindex="-1">
   <div class="wrap">
     <header class="page-head">
-      <h1>ルミナの今と、これから。</h1>
+      <h1>開発の記録</h1>
       <p class="lead">ルミナは、会話と3D空間での動きをつなぐAIキャラクターとして開発しています。話して、まわりの様子をつかみ、その場に合った動きにつなげる。そのための試作と確認を重ねています。このページでは、進み具合や測った結果、試作動画をご紹介します。</p>
       <p class="updated">2026年12月11日更新。12月の実機デモ動画、3Dアバター刷新、空のお城の小物刷新、目のカメラを使った自律歩行の記録を追加しました。試験はいずれも制作者のMac（Apple M1 Max・32GB）で動かした試作アプリで行っています。</p>
       <nav class="toc" aria-label="このページの内容">
@@ -192,9 +192,9 @@
         <p>歩行と追従では、Godotで通れる経路を求め、足裏と床の位置を合わせます。生成を指定した動作では、ARDYが指示からVRMA形式のアニメーションを作り、ルミナの3Dモデルで再生します。接触動作ではさらに、手足の関節の角度を計算する逆運動学で、指先を対象の表面に合わせています。</p>
       </div>
       <div class="theme-grid">
-        <article class="card theme-card"><a class="theme-media" href="images/sm05/conversation-1280.webp"><img src="images/sm05/conversation-640.webp" srcset="images/sm05/conversation-640.webp 640w, images/sm05/conversation-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>言葉を、交わす。</h3><p>話の流れをくみ取って、いろいろな話題に応える。返事を待つ時間も短くして、言葉のキャッチボールが自然に続く会話を目指しています。</p></article>
-        <article class="card theme-card"><a class="theme-media" href="images/sm05/dawn-1280.webp"><img src="images/sm05/dawn-640.webp" srcset="images/sm05/dawn-640.webp 640w, images/sm05/dawn-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="お城の室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>周りに、気づく。</h3><p>目の前に何があって、いまどんな状況なのか。見えているものを手がかりに周りの様子をつかみ、その場に合った反応につなげていきます。</p></article>
-        <article class="card theme-card"><a class="theme-media" href="images/sm05/atelier-1280.webp"><img src="images/sm05/atelier-640.webp" srcset="images/sm05/atelier-640.webp 640w, images/sm05/atelier-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="制作室に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>自分で考え、動く。</h3><p>目指す場所まで、どう進めばいいのか。周りを見て動き方を選び、通れないところがあれば道を考え直す。そんなふうに自分で判断して動けるかを、試しています。</p></article>
+        <article class="card theme-card"><a class="theme-media" href="images/sm05/conversation-1280.webp"><img src="images/sm05/conversation-640.webp" srcset="images/sm05/conversation-640.webp 640w, images/sm05/conversation-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>言葉で応える</h3><p>話しかけると、言葉で応えます。返事が届くまでの時間も測りました。</p></article>
+        <article class="card theme-card"><a class="theme-media" href="images/sm05/dawn-1280.webp"><img src="images/sm05/dawn-640.webp" srcset="images/sm05/dawn-640.webp 640w, images/sm05/dawn-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="お城の室内に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>周りを見る</h3><p>目の前に何があって、いまどんな状況なのか。見えているものを手がかりに周りの様子をつかみ、その場に合った反応につなげていきます。</p></article>
+        <article class="card theme-card"><a class="theme-media" href="images/sm05/atelier-1280.webp"><img src="images/sm05/atelier-640.webp" srcset="images/sm05/atelier-640.webp 640w, images/sm05/atelier-1280.webp 1280w" sizes="(max-width: 960px) min(860px, calc(100vw - 2 * clamp(20px, 5vw, 48px) - 2px)), 272px" width="640" height="360" loading="lazy" decoding="async" alt="制作室に立つルミナ"><span class="visually-hidden">（大きな画像を開く）</span></a><h3>自分で動く</h3><p>自分の目で見て、お城の中を歩きます。通れないところがあれば、道を考え直します。</p></article>
       </div>
     </section>
     <section id="release" aria-labelledby="release-title">
