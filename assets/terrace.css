@@ -404,3 +404,11 @@ body{margin:0}
 }
 
 .news{padding:110px var(--m) 20px;background:#fff}.news h2{font:900 38px/1.5 var(--min);letter-spacing:.05em;margin-bottom:26px}.news-item{max-width:640px;margin-bottom:56px}.news-item time{font-size:14px;letter-spacing:.08em}.news-item h3{font:700 26px/1.6 var(--min);letter-spacing:.03em;margin:6px 0}.news-item p{margin-bottom:18px}.news-item img{width:100%;height:auto;display:block;border-radius:8px}@media(max-width:760px){.news{padding:70px var(--m) 10px}.news h2{font-size:29px}}
+
+/* 2027-01-02: トップから視聴ページ導線を削除した後の配置調整 */
+.lu .front .dn{grid-column:3}
+.lu .mbtn{margin-left:auto}
+.lu .act .guide{right:calc(var(--m) + 48px)}
+@media (max-width:760px),(max-aspect-ratio:1/1){
+  .lu .act .guide{position:relative;left:auto;right:auto;bottom:auto;translate:none;display:block;margin:28px auto 0;height:420px}
+}
