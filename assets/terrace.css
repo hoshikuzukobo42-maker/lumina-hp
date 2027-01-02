@@ -402,3 +402,5 @@ body{margin:0}
 @media (max-height:355px) and (max-aspect-ratio:3/2) {
   .lu .tate {font-size:min(2.85svh,3vw)}
 }
+
+.news{padding:110px var(--m) 20px;background:#fff}.news h2{font:900 38px/1.5 var(--min);letter-spacing:.05em;margin-bottom:26px}.news-item{max-width:640px;margin-bottom:56px}.news-item time{font-size:14px;letter-spacing:.08em}.news-item h3{font:700 26px/1.6 var(--min);letter-spacing:.03em;margin:6px 0}.news-item p{margin-bottom:18px}.news-item img{width:100%;height:auto;display:block;border-radius:8px}@media(max-width:760px){.news{padding:70px var(--m) 10px}.news h2{font-size:29px}}
