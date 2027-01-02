@@ -600,3 +600,24 @@ body{overflow-x:clip}
  .vision-home .hero-actions .btn.primary{flex:0 1 auto;min-height:48px}
  .vision-home .vision-record-link{min-height:44px}
 }
+
+/* 2027-01-03 Grok相談: 一系統化 */
+.masthead{background:#fbf8fc;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--line)}
+.masthead::after{display:none}
+.global-nav span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;color:var(--accent);font-size:14px;font-weight:700;white-space:nowrap}
+.footer-nav span{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:#fff}
+.hero::before,.hero-bg::after,.hero-bg::before,.hero-copy::before,
+.section.alt::before,#about::before,#gallery::before,#faq::before,
+.film::before,.site-footer::before,.page-head::after,.contact-card{background-image:none!important;animation:none!important}
+.section.alt{background:#f2eef9}
+.site-footer{background:var(--night)}
+.film{background:var(--night)}
+.dev-fold{border-top:1px solid var(--line);padding:6px 0}
+.dev-fold>summary{cursor:pointer;font-size:20px;font-weight:700;color:var(--ink);padding:14px 0;list-style-position:outside}
+.dev-first-links{margin-top:14px}
+.dev-numbers{margin-top:10px}
+@media (max-width:760px){
+  .masthead-inner{flex-direction:column;align-items:stretch;gap:0;padding-top:6px}
+  .global-nav{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;margin-inline:0;padding:0 0 6px}
+  .global-nav a,.global-nav span{padding:0 9px;font-size:13.5px}
+}

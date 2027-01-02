@@ -402,3 +402,23 @@ body{margin:0}
 @media (max-height:355px) and (max-aspect-ratio:3/2) {
   .lu .tate {font-size:min(2.85svh,3vw)}
 }
+
+/* 2027-01-03 Grok相談: 状態文と肩書き */
+.lu .title b{word-break:keep-all;line-break:strict;overflow-wrap:normal}
+.lu .state{margin:0;font:500 15px/1.7 var(--sans);color:#271f36;max-width:34em}
+.lu .state strong{font-weight:700}
+.lu .state span{display:inline}
+.lu .global-nav{display:flex;gap:4px;flex-wrap:wrap}
+.lu .global-nav a,.lu .global-nav span{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:99px;text-decoration:none;font-size:14px;white-space:nowrap}
+.lu .global-nav span{font-weight:700}
+.lu .footer-nav span{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700}
+@media (min-width:761px){
+  .lu .title{width:min(calc(var(--H)*.82),calc(var(--hx) - var(--m) - 8px))}
+  .lu .title b{font-size:clamp(16px,calc(var(--H)*.04),36px);white-space:nowrap}
+  .lu .front .state{justify-self:start;align-self:center}
+}
+@media (max-width:760px){
+  .lu .title b{font-size:19px}
+  .lu .state{margin:10px 0 12px;font-size:14px}
+  .lu .global-nav{display:none}
+}

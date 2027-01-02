@@ -273,3 +273,13 @@ body{margin:0}
   .lu .wait p:not(.big) {font-size:14px}
   .lu .wait .astro {opacity:.25;right:-20%}
 }
+
+/* 2027-01-03 Grok相談: 共通ヘッダー */
+.lu .hd{background:#fbf8fc;color:#271f36;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 20px}
+.lu .hd .brand{color:#271f36;text-decoration:none;font:600 20px/1 var(--latin,sans-serif);letter-spacing:.2em;min-height:44px;display:inline-flex;align-items:center}
+.lu .global-nav{display:flex;gap:4px;flex-wrap:wrap}
+.lu .global-nav a,.lu .global-nav span{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:99px;text-decoration:none;font-size:14px;white-space:nowrap;color:#3b3249}
+.lu .global-nav span{font-weight:700}
+.lu .prestate{margin-top:8px}
+.lu .oct-note{margin-top:14px}
+.lu .oct-note a{color:inherit}
