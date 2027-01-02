@@ -6,7 +6,7 @@
 html{background:#0b0828}
 body{margin:0}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-/* Lumina - 空の城の三つの部屋（テラス＝公式サイト、星見の間＝視聴ページ）
+/* Lumina - 空の城の三つの部屋（テラス＝公式サイト、星見の間＝試作の記録）
    --h / --w are 1% of the visible screen; on the design canvas the frame plays the role of the screen. */
 .lu{--h:1svh;--w:1vw;
   --ink:#1c1446;--ink2:#4a4080;--vio:#4a2f9e;--gold:#d69a2d;--gold2:#f2c766;--sky:#6fa9ee;--mist:#eef0ff;--stone:#dfdff6;--stone2:#c3c3e6;--night:#0f0b30;

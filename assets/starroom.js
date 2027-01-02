@@ -1,4 +1,4 @@
-/* 視聴ページ（星見の間） */
+/* 試作の記録（星見の間） */
 const starroom = (root, frame, first) => {
   const { one, all, open, leave, live } = kit(root, frame);
   const main = one('main'), screen = one('.screen'), film = one('.film'), after = one('.after'), broken = one('.broken'), pp = one('.pp'), seek = one('.seek'), tm = one('.tm');
